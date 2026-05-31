@@ -1,0 +1,9 @@
+Deliverable,AI Capability Level,Note
+1. Compatibility Matrix,Moderate,"I can provide the framework and known flagship support (like DeX), but I cannot scrape real-time refurbished pricing for the Indian market or definitively verify USB-C Alt Mode for every obscure budget handset."
+2. V1 Architecture Memo,High,"Excellent fit. I can clearly outline the pros, cons, and technical tradeoffs of your 4 proposed paths."
+3. BOM and Prototype Plan,Moderate,"I can provide a structural BOM (listing necessary components like eDP controllers and PD hubs), but I cannot provide accurate wholesale component pricing or custom PCB schematics."
+"4. UX Spec (""Study Mode"")",High,"I can easily draft a comprehensive, empathetic, and secure user flow for the child-safe workspace and parent exit paths."
+5. Pilot Plan,High,"I can design a robust operational plan, including KPIs, survey questions, and rollout phases for schools/NGOs."
+6. Risk Register,High,"I can map out technical, operational, and adoption risks with realistic mitigations."
+7. 12-Week Timeline,High,I can generate a realistic agile sprint schedule based on your phases.
+8. Deck Outline,High,I can structure a compelling pitch narrative using the demographic data you have already provided.
